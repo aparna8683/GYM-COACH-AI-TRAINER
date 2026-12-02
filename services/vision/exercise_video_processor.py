@@ -1,7 +1,7 @@
 from streamlit_webrtc import VideoProcessorBase
 import os
 import threading
-import cv2 j ,py puumulk;y lup]855500
+import cv2 
 import numpy as np
 import mediapipe as mp
 import av
