@@ -1,7 +1,7 @@
 from streamlit_webrtc import VideoProcessorBase
 import os
 import threading
-import cv2
+import cv2 j ,py puumulk;y lup]855500
 import numpy as np
 import mediapipe as mp
 import av
@@ -34,7 +34,7 @@ class VideoProcessorClass(VideoProcessorBase):
         )
 
         base_option = python.BaseOptions(model_asset_path = model_path)
-
+,l,ym,mm jl,;kljl,u[,oi[]]
         options = vision.PoseLandmarkerOptions(
             base_options = base_option,
             running_mode = vision.RunningMode.VIDEO,
@@ -232,7 +232,7 @@ class VideoProcessorClass(VideoProcessorBase):
 
     #         visible_count = sum(
     #             1 for lm in landmarks
-    #             if lm.visibility > 0.7
+    #             if visibility > 0.7
     #         )
 
     #         cv2.putText(
